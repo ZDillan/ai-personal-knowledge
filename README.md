@@ -20,7 +20,8 @@ ai-personal-knowledge/
 │   └── program-prompt-template.md # 自用程序提示词模板
 └── topics/
     ├── ai-app-ui-skill.md     # AI App UI 质感 Skill 备忘
-    └── claude-code-setup.md   # Claude Code 配置备忘
+    ├── claude-code-setup.md   # Claude Code 配置备忘
+    └── vibe-coding.md         # Vibe Coding 设计决策日志规则
 └── archive/                   # 历史版本与旧记录备份
 ```
 
@@ -30,7 +31,8 @@ ai-personal-knowledge/
 2. 回复风格遵守 `preferences.md`；
 3. 健康建议遵守 `health.md` 的通用注意项；
 4. 做程序或小工具时，使用 `templates/program-prompt-template.md`；
-5. 文件里没有记录的信息不要臆测，先询问确认。
+5. 做 Vibe Coding / 网页或 App 功能时，遵守 `topics/vibe-coding.md` 的决策记录要求；
+6. 文件里没有记录的信息不要臆测，先询问确认。
 
 ## 隐私原则
 
@@ -42,3 +44,4 @@ ai-personal-knowledge/
 
 - 2026-12-06：初始版本，包含基本信息、职业（邮政投递员）、爱好（篮球）、通用健康与偏好背景。
 - 2026-12-12：完善求职、设备治理、网盘、AI 工具、证据优先、风险确认和 Windows 原生协作规则；更新 AI 加载提示词与 README 目录。
+- 2026-12-31：新增 Vibe Coding 设计决策日志规则，要求记录未明示的品味、默认选择、备选方案与取舍。
