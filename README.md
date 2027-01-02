@@ -21,7 +21,8 @@ ai-personal-knowledge/
 └── topics/
     ├── ai-app-ui-skill.md     # AI App UI 质感 Skill 备忘
     ├── claude-code-setup.md   # Claude Code 配置备忘
-    └── vibe-coding.md         # Vibe Coding 设计决策日志规则
+    ├── vibe-coding.md         # Vibe Coding 设计决策日志规则
+    └── git-ai-quickstart.md   # AI 时代 Git 速通：非程序员版本管理、多 Agent 并行与常见报错
 └── archive/                   # 历史版本与旧记录备份
 ```
 
@@ -45,3 +46,4 @@ ai-personal-knowledge/
 - 2026-12-06：初始版本，包含基本信息、职业（邮政投递员）、爱好（篮球）、通用健康与偏好背景。
 - 2026-12-12：完善求职、设备治理、网盘、AI 工具、证据优先、风险确认和 Windows 原生协作规则；更新 AI 加载提示词与 README 目录。
 - 2026-12-31：新增 Vibe Coding 设计决策日志规则，要求记录未明示的品味、默认选择、备选方案与取舍。
+- 2027-01-02：新增《AI 时代 Git 速通》整理笔记（基于抖音「鳕小堡Cody」视频提取并以官方资料补充），含 Windows 命令速查、多 Agent Worktree 并行、AI 协作提示词模板与常见报错处理；同步更新目录索引。
